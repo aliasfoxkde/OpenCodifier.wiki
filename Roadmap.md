@@ -35,7 +35,7 @@ Status as recorded in `docs/PLAN.md` (phase table, current at the v0.6.1 release
 | 20 | Coverage restoration (escalation core) | **done** — 98.39 % in-image DA; ratchet retired at the reachable ceiling; floor rests at 97.5 fixed |
 | 23 | v0.5.0 release cut | **done** — 9-leg matrix, single-tree attestations |
 | **21** | **Site WCAG 2.1 AAA + progressive enhancement** | **opened** — audit + fixes landed; deploy + X/Discord presence pending |
-| **22** | **Docs freshness sweep** | **opened** |
+| **22** | **Docs freshness sweep** | **in progress** — 2026-10-15 sweep landed (SECURITY matrix, D11 axum pin, §36 route amendment, itemgen in ARCHITECTURE, site counts); wiki cross-checks ride the same phase |
 | **24** | **RESEARCH §15.6 enhancement program** | **in progress** — items 1–4, 8–10 + §15.8 fold-ins done; items 5/6 sized, deferred per the §15.6 note |
 
 (Phase 22 exists because docs lag code — the phase table above will drift from `docs/PLAN.md`; the in-repo table wins.)
@@ -47,6 +47,25 @@ Status as recorded in `docs/PLAN.md` (phase table, current at the v0.6.1 release
 - **Phase 21** — site accessibility follow-through: the remaining deploy + ecosystem-presence items (verified links before handles ship — the site's no-guessed-links rule).
 - **Phase 22** — the docs freshness sweep this wiki accompanies.
 - **Phase 24** — the §15.6 enhancement program: remaining sized items are NLI-first (24j/24k); the model-rung options and the verifier path stage behind feature gates until their parity legs close.
+
+**The vision rung (designed, not started).** A requirement, not a wish:
+competing decision rungs expose image input, and OpenCodifier needs it as
+an **optional lever that routes only when needed** — comprehensive over
+the image-bearing decision surface (screenshot/chart/document
+classification, table extraction routing) and fast on CPU. The shape
+follows the binding rules: an `ImageBackend` seam beside
+`InferenceBackend`/`EmbeddingBackend` in `opencodifier-runtime` (ONNX
+behind the feature gate, per D11 — no Python at runtime, §73); the rung
+sits above lexical/embedding in the escalation ladder and fires **only on
+image-bearing requests**; outputs are candidate-conditioned typed
+decisions, never free-form generation; confidence passes the mandatory
+calibration gate (raw softmax is never exposed); cache keys carry the
+vision model + calibration versions like every other cache key; models
+are explicit opt-in pulls, never auto-downloaded (the release policy).
+"Comprehensive and fast" is sized honestly: small quantized vision
+encoders (SigLIP-class) through the same ONNX CPU path, with the
+verifier contract (agree → accept, disagree → abstain) mirrored from the
+text ladder. Sizing and the first parity fixtures are the open work.
 
 **From the training program** (`docs/TRAINING.md`, evidence-ranked next levers): consensus-flip patch / strands consensus pass (quality-first), the T3.4 4B contingency, and the #150 eval-lane-v2 work (the CPU fork lane's determinism-replay gate needs a load-pinned window or a tolerance definition — recorded, not hand-waved).
 

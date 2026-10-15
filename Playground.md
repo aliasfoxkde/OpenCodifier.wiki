@@ -39,7 +39,7 @@ The playground exists to *show* the decision runtime, and it is governed by the 
 
 ## The game library
 
-Eighteen games (each a page under [opencodifier.pages.dev](https://opencodifier.pages.dev), one DOM-free core each). One-liners from the cores' own headers:
+Nineteen playable surfaces (each a page under [opencodifier.pages.dev](https://opencodifier.pages.dev), one DOM-free core each). One-liners from the cores' own headers:
 
 | Game | What it demonstrates |
 |---|---|
@@ -53,7 +53,8 @@ Eighteen games (each a page under [opencodifier.pages.dev](https://opencodifier.
 | **Ask the Engine (Quiz)** | a multiple-choice quiz where *every* engine answer is a real choice request over the option candidates |
 | **Choose Your Door** | the "can it decide?" rung in miniature: N doors, one character, whole reasoning revealed |
 | **RPSLS++** | rock-paper-scissors-lizard-spock on an extendable move graph; a new move may join only if every pair resolves |
-| **Cube Solver** | a 3×3×3 cube whose move permutations are derived from geometry, never hand-transcribed |
+| **Twisty Cubes 2×2–21×21** | the whole N×N family: two verified cores (3×3 layer-by-layer; 2×2 with a BFS-permuted finish), SiGN wide turns, CSS-3D orbit below 4×4 and a canvas net above, piece-law validation on every position, and honest free play where no solver is proved |
+| **Rubik's Clock** | the WCA clock solved by linear algebra, not luck: a TNoodle-pinned move table, a rank-14 basis over Z₁₂, a unique solution per legal position, and a deliberate no-engine page — an exact rule is cheaper than a model |
 | **Maze Solver** | pure maze logic shared by the maze and pacman demos |
 | **GridWars** | twin-stick neon arena on a warping spring grid |
 | **Fighter (Sparring Partner)** | side-view sparring: pure simulation, deterministic given `(seed, config, input script)` |

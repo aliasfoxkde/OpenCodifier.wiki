@@ -22,7 +22,7 @@ Status as recorded in `docs/PLAN.md` (phase table, current at the v0.6.1 release
 | 7 | `opencodifier-model` serving contract + embedding classifier | **done** |
 | 8 | `opencodifier-cli` | **done** — D13 exit codes |
 | 9 | `opencodifier-http` | **done** — axum 0.8, loopback gate |
-| 10 | `opencodifier-mcp` | **done** — rmcp 2.2 stdio, six tools |
+| 10 | `opencodifier-mcp` | **done** — rmcp 3.13 stdio, six tools |
 | 11 | E2E recipes + docs book | **done** |
 | 12 | Release engineering | **done** — v0.1.0; pipeline of record green through GitForge |
 | 13 | Decision-model benchmark | **done** — D16 tier scheme |

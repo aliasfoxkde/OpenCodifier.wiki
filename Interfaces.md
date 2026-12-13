@@ -56,7 +56,7 @@ Error contract: `{"error": {"code", "message"}}` on every route; HTTP status by 
 
 ## MCP
 
-`opencodifier mcp serve` — rmcp **2.2** (D1 pin; the 3.x major line is not adopted, D17) over **stdio only**, so the surface is local by construction: there is no socket to bind and no flag that opens it outward.
+`opencodifier mcp serve` — rmcp **3.13** (D1 pin; migrated from 2.2 on 2026-12-13, D17) over **stdio only**, so the surface is local by construction: there is no socket to bind and no flag that opens it outward.
 
 Six tools: `codify_decide`, `codify_batch`, `codify_graph`, `codify_validate`, `codify_verify`, `codify_explain`.
 

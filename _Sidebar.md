@@ -36,7 +36,7 @@
 **External**
 
 - [Repository](https://github.com/aliasfoxkde/OpenCodifier)
-- [Releases (v0.6.1)](https://github.com/aliasfoxkde/OpenCodifier/releases)
+- [Releases (v0.6.2)](https://github.com/aliasfoxkde/OpenCodifier/releases)
 - [Live site](https://opencodifier.pages.dev)
 - [Benchmark board](https://opencodifier.pages.dev/benchmarks.html)
 - [Weights on HuggingFace](https://huggingface.co/aliasfox)

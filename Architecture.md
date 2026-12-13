@@ -27,7 +27,7 @@ A Rust workspace (edition 2024, MSRV 1.90) of eleven crates under `crates/`, org
 | `opencodifier-itemgen` | corpus tooling | D37 relational/contrastive item generator: sample → render through the engine's extraction grammar → solver-verify. **Corpus emission only — never a serving dependency** |
 | `opencodifier-http` | interface | axum 0.8 `/v1` API (D12 amended), loopback-default bind, error envelope, `x-opencodifier-format` selection (D30) |
 | `opencodifier-cli` | interface | clap v4 binary `opencodifier`: decide / graph / serve / mcp / models / ladder / recipe, D13 exit codes |
-| `opencodifier-mcp` | interface | rmcp 2.2 stdio server, six `codify_*` tools (D17). Stdio only — local by construction |
+| `opencodifier-mcp` | interface | rmcp 3.13 stdio server, six `codify_*` tools (D17). Stdio only — local by construction |
 | `opencodifier-wasm` | interface | `WasmEngine` over the zero-ML stack for `wasm32-unknown-unknown` (D23); dual glue (web + nodejs) in releases |
 | `opencodifier-ffi` | interface | C-ABI staticlib over the same `wire` module (D24); hand-written `include/ocffi.h` that integration tests re-declare so header and implementation cannot drift |
 
@@ -66,7 +66,7 @@ Native IR is the truth; adapters are **total functions in both directions** with
 | `llamacpp` | opencodifier-model | ureq (sync HTTP client only, D26) |
 | `tokenizers` | opencodifier-model | `tokenizers` 0.22 + `fancy-regex` (Kai reference encoder, D33) |
 | `http` | opencodifier-http | axum 0.8, tokio |
-| `mcp` | opencodifier-mcp | rmcp 2.2 (D1) |
+| `mcp` | opencodifier-mcp | rmcp 3.13 (D1) |
 | `cli` | opencodifier-cli | clap v4 |
 | `wasm` | opencodifier-wasm | wasm-bindgen, getrandom js |
 

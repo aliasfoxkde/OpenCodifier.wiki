@@ -4,7 +4,7 @@
 
 It is **not** a chatbot, not an LLM wrapper, not a decision-tree classifier, and not a "Jev clone" (Jev/System One compatibility is one adapter mode, not the identity). It is the decision *substrate* an AI system calls **before** invoking a large model.
 
-**Status:** `v0.7.1` live (published 2026-12-17) — pre-1.0, but real and runnable today. The canonical IR, four schema adapters, the deterministic engine, the CLI / HTTP / MCP / WASM / FFI interfaces, and the first gated model weights are all shipped and tested.
+**Status:** `v0.7.2` live (published 2026-12-17) — pre-1.0, but real and runnable today. The canonical IR, four schema adapters, the deterministic engine, the CLI / HTTP / MCP / WASM / FFI interfaces, and the first gated model weights are all shipped and tested.
 
 ---
 
@@ -48,7 +48,7 @@ Full walkthrough: **[[Getting-Started]]**.
 | [[Getting-Started]] | Build requirements, `just` recipes, first run, the exit-code contract, recipes/, HTTP quickstart |
 | [[Interfaces]] | CLI subcommands, every HTTP route, the six MCP tools, WASM, the C-ABI FFI |
 | [[Models]] | HuggingFace releases, the release gate policy, calibration artifacts, training pointers |
-| [[Releases]] | v0.7.1, the native asset matrix, attestations, release history back to v0.1.0 |
+| [[Releases]] | v0.7.2, the native asset matrix, attestations, release history back to v0.1.0 |
 | [[Playground]] | The games program, the Decisions SDK, the honesty rules, the site pages |
 
 ### Participate
@@ -73,5 +73,5 @@ Full walkthrough: **[[Getting-Started]]**.
 - Repo: <https://github.com/aliasfoxkde/OpenCodifier>
 - Live site + measured benchmark board: <https://opencodifier.pages.dev>
 - Weights: <https://huggingface.co/aliasfox/OpenCodifier-Decision-2B-v6full> (org: <https://huggingface.co/aliasfox>)
-- Releases: <https://github.com/aliasfoxkde/OpenCodifier/releases> (current: v0.7.1)
+- Releases: <https://github.com/aliasfoxkde/OpenCodifier/releases> (current: v0.7.2)
 - License: Apache-2.0

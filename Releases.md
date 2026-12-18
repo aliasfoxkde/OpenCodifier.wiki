@@ -1,6 +1,6 @@
 # Releases
 
-**Current release: `v0.6.2`** (published 2026-11-02) — a nine-target asset matrix, every artifact carrying a per-target SHA-256 attestation and a summarized `sha256sums.txt`. Weights are **never** attached to releases: model weights publish to HuggingFace only, gate-gated ([[Models]]).
+**Current release: `v0.7.1`** (published 2026-12-17) — a nine-target asset matrix, every artifact carrying a per-target SHA-256 attestation and a summarized `sha256sums.txt`. Weights are **never** attached to releases: model weights publish to HuggingFace only, gate-gated ([[Models]]).
 
 **Related pages:** [[Models]] (the weights policy) · [[Security]] (artifact integrity) · [[Roadmap]] (what is next).
 
